@@ -21,7 +21,7 @@ public final class AmadeImagescanApplication {
 
     /** Opens the image file named as first argument, if any. */
     public static void main(String[] args) {
-        AmadeApplication.launch(APP, injector -> {
+        AmadeApplication.launchSingle(APP, args, injector -> {
             MainWindow window = injector.getInstance(MainWindow.class);
             MainPresenter presenter = injector.getInstance(MainPresenter.class);
             window.bind(presenter);
